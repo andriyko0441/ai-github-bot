@@ -1641,5 +1641,129 @@
   "caption": "<b>LLM на чистом x86-64 NASM</b>\n\nПроект llm.asm реализует запуск моделей, обучение и даже собственную ОС на чистом x86-64 NASM. Никакой libc и внешних библиотек — только ассемблер и AVX2.\n\n<b>Что умеет:</b>\n• Инференс Qwen3-0.6B за 15 КБ с обходом llama.cpp\n• Загрузочная Bare-Metal ОС размером 27 КБ\n• Обучение Mini-GPT с живым Braille TUI интерфейсом\n\n👤 <b>Кому пригодится:</b> Системным программистам и разработчикам low-level AI\n\n⭐ 4.1K · Assembly · MIT\n🔗 <a href=\"https://github.com/alesha-pro/llm.asm\">Открыть на GitHub</a>\n\n#assembly #llm #osdev",
   "admin_msg_id": 75,
   "photo_file_id": "AgACAgIAAxkDAANLaw3pJkIaqBSnfh17hrFd7LbaU5MAAosqaxuJy3BIkf4DE34Eq2ABAAMCAAN5AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-07",
+  "id": "8fe7386c",
+  "full_name": "ersinkoc/phonebox",
+  "url": "https://github.com/ersinkoc/phonebox",
+  "created_at": "2026-12-06T21:49:45.509095+00:00",
+  "status": "pending",
+  "stars_short": "13K",
+  "language": "JavaScript",
+  "license": "MIT",
+  "title": "PhoneBox: панель управления с телефона",
+  "intro": "Инструмент для превращения старого Android-телефона (от версии 5+) в беспроводную или проводную панель управления для Windows, Linux и macOS.",
+  "features": [
+   "Мониторинг ресурсов ПК и сессий AI-кодинга",
+   "Сенсорное управление и макросы через Control Deck",
+   "Интеграция с Home Assistant и вебхуками"
+  ],
+  "who": "Разработчики, сисадмины и любители кастомизации рабочих мест.",
+  "hashtags": [
+   "android",
+   "dashboard",
+   "opensource"
+  ],
+  "category": "Инструменты",
+  "card_text": "Превратите старый Android-смартфон в настраиваемую сенсорную панель для мониторинга ПК, AI-кодинга и медиа.",
+  "install": "irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex",
+  "red_flags": "Релизные агенты пока неподписаны, антивирус или SmartScreen могут выдать предупреждение.",
+  "caption": "<b>PhoneBox: панель управления с телефона</b>\n\nИнструмент для превращения старого Android-телефона (от версии 5+) в беспроводную или проводную панель управления для Windows, Linux и macOS.\n\n<b>Что умеет:</b>\n• Мониторинг ресурсов ПК и сессий AI-кодинга\n• Сенсорное управление и макросы через Control Deck\n• Интеграция с Home Assistant и вебхуками\n\n👤 <b>Кому пригодится:</b> Разработчики, сисадмины и любители кастомизации рабочих мест.\n\n⭐ 13K · JavaScript · MIT\n🔗 <a href=\"https://github.com/ersinkoc/phonebox\">Открыть на GitHub</a>\n\n#android #dashboard #opensource",
+  "admin_msg_id": 78,
+  "photo_file_id": "AgACAgIAAxkDAANOaxXYfS50rzqIZKGj3CCVxrTvnHUAApImaxsDDbFI13SDecmTiusBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-07",
+  "id": "d0aaf751",
+  "full_name": "haziqahmedqasmi/PeakCut",
+  "url": "https://github.com/haziqahmedqasmi/PeakCut",
+  "created_at": "2026-12-06T21:50:03.517681+00:00",
+  "status": "pending",
+  "stars_short": "2.2K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "PeakCut: AI-нарезка видео для Shorts и TikTok",
+  "intro": "Инструмент с открытым исходным кодом для создания вертикальных клипов из длинных видео и стримов с помощью AI.",
+  "features": [
+   "Нарезка YouTube, Twitch и Kick ссылок",
+   "Генерация пословных субтитров и хуков",
+   "Поддержка локальных и облачных AI моделей"
+  ],
+  "who": "Контент-мейкерам, стримерам и авторам шортс",
+  "hashtags": [
+   "ai",
+   "video",
+   "python"
+  ],
+  "category": "Генерация видео",
+  "card_text": "Open-source инструмент для превращения длинных видео и стримов в вертикальные ролики с субтитрами.",
+  "install": "git clone <this repository> C:\\peakcut",
+  "red_flags": "",
+  "caption": "<b>PeakCut: AI-нарезка видео для Shorts и TikTok</b>\n\nИнструмент с открытым исходным кодом для создания вертикальных клипов из длинных видео и стримов с помощью AI.\n\n<b>Что умеет:</b>\n• Нарезка YouTube, Twitch и Kick ссылок\n• Генерация пословных субтитров и хуков\n• Поддержка локальных и облачных AI моделей\n\n👤 <b>Кому пригодится:</b> Контент-мейкерам, стримерам и авторам шортс\n\n⭐ 2.2K · Python · MIT\n🔗 <a href=\"https://github.com/haziqahmedqasmi/PeakCut\">Открыть на GitHub</a>\n\n#ai #video #python",
+  "admin_msg_id": 79,
+  "photo_file_id": "AgACAgIAAxkDAANPaxXYjhiFZJKAiCH6J7PkaaXilscAApUmaxsDDbFIbOYpyTbrxhABAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-07",
+  "id": "ea395ab3",
+  "full_name": "sol1560/Captae",
+  "url": "https://github.com/sol1560/Captae",
+  "created_at": "2026-12-06T21:50:20.737068+00:00",
+  "status": "pending",
+  "stars_short": "2.1K",
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "title": "Captae: локальный менеджер медиа и MCP для AI",
+  "intro": "Captae — это опенсорсный инструмент для скачивания и управления медиафайлами, оснащенный браузерным расширением и MCP-сервером для работы с Claude и Cursor.",
+  "features": [
+   "Загрузка видео и аудио с тысяч сайтов через yt-dlp",
+   "Встроенный MCP-сервер для интеграции с AI-ассистентами",
+   "Поиск по субтитрам и локальная конвертация медиа"
+  ],
+  "who": "Разработчики и пользователи AI-ассистентов, которым нужна локальная медиатека",
+  "hashtags": [
+   "Captae",
+   "MCP",
+   "Rust"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Загружайте видео, управляйте медиатекой и подключайте AI-ассистентов через MCP на macOS, Windows и Linux.",
+  "install": "git clone https://github.com/sol1560/Captae.git",
+  "red_flags": "",
+  "caption": "<b>Captae: локальный менеджер медиа и MCP для AI</b>\n\nCaptae — это опенсорсный инструмент для скачивания и управления медиафайлами, оснащенный браузерным расширением и MCP-сервером для работы с Claude и Cursor.\n\n<b>Что умеет:</b>\n• Загрузка видео и аудио с тысяч сайтов через yt-dlp\n• Встроенный MCP-сервер для интеграции с AI-ассистентами\n• Поиск по субтитрам и локальная конвертация медиа\n\n👤 <b>Кому пригодится:</b> Разработчики и пользователи AI-ассистентов, которым нужна локальная медиатека\n\n⭐ 2.1K · Rust · AGPL-3.0\n🔗 <a href=\"https://github.com/sol1560/Captae\">Открыть на GitHub</a>\n\n#Captae #MCP #Rust",
+  "admin_msg_id": 80,
+  "photo_file_id": "AgACAgIAAxkDAANQaxXYoNvhTiALQ8iphrFnI9z9KQIAApcmaxsDDbFI9OIuvp4YTmwBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-07",
+  "id": "4ea6374f",
+  "full_name": "seeARMS/keystone",
+  "url": "https://github.com/seeARMS/keystone",
+  "created_at": "2026-12-06T21:50:38.803787+00:00",
+  "status": "pending",
+  "stars_short": "1.2K",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "title": "Keystone — виртуальные AI Key и AI Port для UniFi Protect",
+  "intro": "Бесплатная альтернатива дорогим модулям Ubiquiti AI Key и AI Port. Позволяет запустить локальные AI-функции для UniFi Protect на собственном железе.",
+  "features": [
+   "Поиск по видео на естественном языке и по фото",
+   "Распознавание лиц и автомобильных номеров",
+   "Умные детекции для сторонних ONVIF-камер"
+  ],
+  "who": "Владельцам систем видеонаблюдения UniFi Protect и домашним сисадминам",
+  "hashtags": [
+   "UniFi",
+   "HomeAssistant",
+   "LocalAI"
+  ],
+  "category": "Локальные нейросети",
+  "card_text": "Бесплатный софт вместо железа Ubiquiti: локальный поиск на естественном языке, распознавание лиц, номеров и умные детекции для камер.",
+  "install": "git clone https://github.com/seeARMS/keystone.git",
+  "red_flags": "",
+  "caption": "<b>Keystone — виртуальные AI Key и AI Port для UniFi Protect</b>\n\nБесплатная альтернатива дорогим модулям Ubiquiti AI Key и AI Port. Позволяет запустить локальные AI-функции для UniFi Protect на собственном железе.\n\n<b>Что умеет:</b>\n• Поиск по видео на естественном языке и по фото\n• Распознавание лиц и автомобильных номеров\n• Умные детекции для сторонних ONVIF-камер\n\n👤 <b>Кому пригодится:</b> Владельцам систем видеонаблюдения UniFi Protect и домашним сисадминам\n\n⭐ 1.2K · Python · Apache-2.0\n🔗 <a href=\"https://github.com/seeARMS/keystone\">Открыть на GitHub</a>\n\n#UniFi #HomeAssistant #LocalAI",
+  "admin_msg_id": 81,
+  "photo_file_id": "AgACAgIAAxkDAANRaxXYsehXEsD2vtuHRQkMcXuDaLAAApkmaxsDDbFIvMBWs51THAcBAAMCAAN3AAM9BA"
  }
 ]
