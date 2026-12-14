@@ -1765,5 +1765,129 @@
   "caption": "<b>Keystone — виртуальные AI Key и AI Port для UniFi Protect</b>\n\nБесплатная альтернатива дорогим модулям Ubiquiti AI Key и AI Port. Позволяет запустить локальные AI-функции для UniFi Protect на собственном железе.\n\n<b>Что умеет:</b>\n• Поиск по видео на естественном языке и по фото\n• Распознавание лиц и автомобильных номеров\n• Умные детекции для сторонних ONVIF-камер\n\n👤 <b>Кому пригодится:</b> Владельцам систем видеонаблюдения UniFi Protect и домашним сисадминам\n\n⭐ 1.2K · Python · Apache-2.0\n🔗 <a href=\"https://github.com/seeARMS/keystone\">Открыть на GitHub</a>\n\n#UniFi #HomeAssistant #LocalAI",
   "admin_msg_id": 81,
   "photo_file_id": "AgACAgIAAxkDAANRaxXYsehXEsD2vtuHRQkMcXuDaLAAApkmaxsDDbFIvMBWs51THAcBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-15",
+  "id": "acc1580d",
+  "full_name": "erkamyaman/sleepytoken",
+  "url": "https://github.com/erkamyaman/sleepytoken",
+  "created_at": "2026-12-14T22:26:34.032292+00:00",
+  "status": "pending",
+  "stars_short": "1.6K",
+  "language": "Rust",
+  "license": "MIT",
+  "title": "Sleepytoken: тратьте остатки AI-токенов ночью",
+  "intro": "Подписки на AI сгорают, даже если лимиты не исчерпаны. Sleepytoken запускает ваши AI-агенты ночью, чтобы превратить идеи из заметок в готовые проекты.",
+  "features": [
+   "Анализирует сессии, заметки и задачи",
+   "Параллельная работа разных агентов",
+   "Утренняя сводка и отчет о проделанной работе"
+  ],
+  "who": "Разработчикам и пользователям AI-подписок, желающим максимизировать лимиты",
+  "hashtags": [
+   "ai",
+   "automation",
+   "rust"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Инструмент на Rust, который тратит неиспользованные за день AI-токены ночью. Агенты пишут код из ваших заметок.",
+  "install": "brew install sleepytoken",
+  "red_flags": "Автор отдельно предупреждает: проект не имеет никакого отношения к криптовалютным токенам и мемкоинам.",
+  "caption": "<b>Sleepytoken: тратьте остатки AI-токенов ночью</b>\n\nПодписки на AI сгорают, даже если лимиты не исчерпаны. Sleepytoken запускает ваши AI-агенты ночью, чтобы превратить идеи из заметок в готовые проекты.\n\n<b>Что умеет:</b>\n• Анализирует сессии, заметки и задачи\n• Параллельная работа разных агентов\n• Утренняя сводка и отчет о проделанной работе\n\n👤 <b>Кому пригодится:</b> Разработчикам и пользователям AI-подписок, желающим максимизировать лимиты\n\n⭐ 1.6K · Rust · MIT\n🔗 <a href=\"https://github.com/erkamyaman/sleepytoken\">Открыть на GitHub</a>\n\n#ai #automation #rust",
+  "admin_msg_id": 89,
+  "photo_file_id": "AgACAgIAAxkDAANZayBtHaAILfCZpZqt609oc-DSEgoAAmMraxszNQABSR0hCbN3NvFIAQADAgADeQADPQQ"
+ },
+ {
+  "publish_from": "2026-12-15",
+  "id": "93eb3cc2",
+  "full_name": "LewisOrton/tailremote",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "created_at": "2026-12-14T22:26:53.777713+00:00",
+  "status": "pending",
+  "stars_short": "4.8K",
+  "language": "C",
+  "license": "AGPL-3.0",
+  "title": "TailRemote — ультрабыстрый удаленный рабочий стол",
+  "intro": "Легковесный хост для удаленного доступа без тяжелых Electron-приложений. Работает поверх Tailscale или локальной сети с аппаратным кодированием HEVC через WebRTC.",
+  "features": [
+   "Размер хоста менее 0.5 МБ",
+   "Стриминг до 120fps по P2P WebRTC",
+   "Просмотр через любой браузер без клиента"
+  ],
+  "who": "Разработчикам и сисадминам для быстрого доступа к своим ПК",
+  "hashtags": [
+   "remotedesktop",
+   "tailscale",
+   "webrtc"
+  ],
+  "category": "Утилиты",
+  "card_text": "Нативный хост размером около 0.5 МБ для macOS, Windows и Omarchy. Стриминг до 120fps через Tailscale или LAN без сторонних облаков.",
+  "install": "Read https://tailremote.com/SKILL.md and install TailRemote on this machine.",
+  "red_flags": "",
+  "caption": "<b>TailRemote — ультрабыстрый удаленный рабочий стол</b>\n\nЛегковесный хост для удаленного доступа без тяжелых Electron-приложений. Работает поверх Tailscale или локальной сети с аппаратным кодированием HEVC через WebRTC.\n\n<b>Что умеет:</b>\n• Размер хоста менее 0.5 МБ\n• Стриминг до 120fps по P2P WebRTC\n• Просмотр через любой браузер без клиента\n\n👤 <b>Кому пригодится:</b> Разработчикам и сисадминам для быстрого доступа к своим ПК\n\n⭐ 4.8K · C · AGPL-3.0\n🔗 <a href=\"https://github.com/LewisOrton/tailremote\">Открыть на GitHub</a>\n\n#remotedesktop #tailscale #webrtc",
+  "admin_msg_id": 90,
+  "photo_file_id": "AgACAgIAAxkDAANaayBtMGS_LSlDz3UZHpqeCvRxwYMAAmQraxszNQABScLa8hoamzDsAQADAgADdwADPQQ"
+ },
+ {
+  "publish_from": "2026-12-15",
+  "id": "ec7f6260",
+  "full_name": "Koimsurai/Arke",
+  "url": "https://github.com/Koimsurai/Arke",
+  "created_at": "2026-12-14T22:27:12.263539+00:00",
+  "status": "pending",
+  "stars_short": "13.8K",
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "title": "Arke — быстрый файловый менеджер для Windows",
+  "intro": "Arke — это быстрый файловый проводник для Windows 10 и 11, написанный на Rust с использованием GPUI. Он не зависает при работе с тяжелыми папками и сетевыми дисками.",
+  "features": [
+   "Мгновенный поиск и индексация локальных дисков",
+   "Разделенный экран, вкладки и превью файлов по пробелу",
+   "Ноль телеметрии, аккаунтов или рекламы"
+  ],
+  "who": "Пользователям Windows, у которых тормозит стандартный проводник",
+  "hashtags": [
+   "Rust",
+   "Windows",
+   "Productivity"
+  ],
+  "category": "Инструменты",
+  "card_text": "Красивый и быстрый файловый проводник для Windows на Rust и GPUI, который никогда не зависает.",
+  "install": "git clone https://github.com/Koimsurai/Arke.git",
+  "red_flags": "Автор предупреждает, что скачивать Arke нужно только с официальной страницы GitHub Releases, Scoop или SourceForge, так как сторонние сайты распространяют вредоносное ПО.",
+  "caption": "<b>Arke — быстрый файловый менеджер для Windows</b>\n\nArke — это быстрый файловый проводник для Windows 10 и 11, написанный на Rust с использованием GPUI. Он не зависает при работе с тяжелыми папками и сетевыми дисками.\n\n<b>Что умеет:</b>\n• Мгновенный поиск и индексация локальных дисков\n• Разделенный экран, вкладки и превью файлов по пробелу\n• Ноль телеметрии, аккаунтов или рекламы\n\n👤 <b>Кому пригодится:</b> Пользователям Windows, у которых тормозит стандартный проводник\n\n⭐ 13.8K · Rust · AGPL-3.0\n🔗 <a href=\"https://github.com/Koimsurai/Arke\">Открыть на GitHub</a>\n\n#Rust #Windows #Productivity",
+  "admin_msg_id": 91,
+  "photo_file_id": "AgACAgIAAxkDAANbayBtQytjSY0efoOlfiWG96jWf3IAAmUraxszNQABSaT7W6H0DAM3AQADAgADdwADPQQ"
+ },
+ {
+  "publish_from": "2026-12-15",
+  "id": "a1b85ac4",
+  "full_name": "HKUDS/Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "created_at": "2026-12-14T22:27:30.052877+00:00",
+  "status": "pending",
+  "stars_short": "7.4K",
+  "language": "JavaScript",
+  "license": "MIT",
+  "title": "Game-Anything: учитесь через интерактивные игры с AI",
+  "intro": "Инструмент для создания интерактивных игр на базе AI, которые помогают изучать сложные темы через практику, а не скучные тесты.",
+  "features": [
+   "21 готовая браузерная игра по разным предметам",
+   "Генерация игр с помощью AI-агентов и ассистентов",
+   "Поддержка 3D-инструментов и офлайн-ассетов"
+  ],
+  "who": "разработчикам, преподавателям и энтузиастам edtech",
+  "hashtags": [
+   "gameanything",
+   "aiagents",
+   "edtech"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Превращайте любые темы в браузерные игры с помощью AI-агентов. 21 готовая игра для обучения от алгоритмов до музыки.",
+  "install": "npx --yes game-anything@latest init",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Game-Anything: учитесь через интерактивные игры с AI</b>\n\nИнструмент для создания интерактивных игр на базе AI, которые помогают изучать сложные темы через практику, а не скучные тесты.\n\n<b>Что умеет:</b>\n• 21 готовая браузерная игра по разным предметам\n• Генерация игр с помощью AI-агентов и ассистентов\n• Поддержка 3D-инструментов и офлайн-ассетов\n\n👤 <b>Кому пригодится:</b> разработчикам, преподавателям и энтузиастам edtech\n\n⭐ 7.4K · JavaScript · MIT\n🔗 <a href=\"https://github.com/HKUDS/Game-Anything\">Открыть на GitHub</a>\n\n#gameanything #aiagents #edtech",
+  "admin_msg_id": 92,
+  "photo_file_id": "AgACAgIAAxkDAANcayBtVS6ZnxMcPdPsjCU22IVjQq0AAmYraxszNQABSWqkgGtez31_AQADAgADdwADPQQ"
  }
 ]
