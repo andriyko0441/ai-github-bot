@@ -1889,5 +1889,129 @@
   "caption": "<b>Game-Anything: учитесь через интерактивные игры с AI</b>\n\nИнструмент для создания интерактивных игр на базе AI, которые помогают изучать сложные темы через практику, а не скучные тесты.\n\n<b>Что умеет:</b>\n• 21 готовая браузерная игра по разным предметам\n• Генерация игр с помощью AI-агентов и ассистентов\n• Поддержка 3D-инструментов и офлайн-ассетов\n\n👤 <b>Кому пригодится:</b> разработчикам, преподавателям и энтузиастам edtech\n\n⭐ 7.4K · JavaScript · MIT\n🔗 <a href=\"https://github.com/HKUDS/Game-Anything\">Открыть на GitHub</a>\n\n#gameanything #aiagents #edtech",
   "admin_msg_id": 92,
   "photo_file_id": "AgACAgIAAxkDAANcayBtVS6ZnxMcPdPsjCU22IVjQq0AAmYraxszNQABSWqkgGtez31_AQADAgADdwADPQQ"
+ },
+ {
+  "publish_from": "2026-12-19",
+  "id": "3e068e89",
+  "full_name": "saadkamal/opensky",
+  "url": "https://github.com/saadkamal/opensky",
+  "created_at": "2026-12-18T21:55:15.189121+00:00",
+  "status": "pending",
+  "stars_short": "5.6K",
+  "language": "JavaScript",
+  "license": "MIT",
+  "title": "Opensky: open-source десктопный AI-агент",
+  "intro": "Бесплатный open-source AI-агент для macOS, Windows и Linux. Позволяет управлять рабочим столом голосом или текстом с помощью разных моделей.",
+  "features": [
+   "Открытие приложений, клики, прокрутка и набор текста",
+   "Работа с ChatGPT, своими API-ключами или локально через Ollama",
+   "Голосовое управление сразу после установки на Mac и Windows"
+  ],
+  "who": "Разработчики и пользователи, ищущие open-source замену OpenAI Skydive",
+  "hashtags": [
+   "ai",
+   "opensky",
+   "opensource"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Управляйте компьютером голосом или текстом через ChatGPT, Gemini или локальные модели. Открывайте приложения и кликайте по кнопкам.",
+  "install": "git clone https://github.com/saadkamal/opensky.git",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Opensky: open-source десктопный AI-агент</b>\n\nБесплатный open-source AI-агент для macOS, Windows и Linux. Позволяет управлять рабочим столом голосом или текстом с помощью разных моделей.\n\n<b>Что умеет:</b>\n• Открытие приложений, клики, прокрутка и набор текста\n• Работа с ChatGPT, своими API-ключами или локально через Ollama\n• Голосовое управление сразу после установки на Mac и Windows\n\n👤 <b>Кому пригодится:</b> Разработчики и пользователи, ищущие open-source замену OpenAI Skydive\n\n⭐ 5.6K · JavaScript · MIT\n🔗 <a href=\"https://github.com/saadkamal/opensky\">Открыть на GitHub</a>\n\n#ai #opensky #opensource",
+  "admin_msg_id": 95,
+  "photo_file_id": "AgACAgIAAxkDAANfayWrxppYDprMvROdj4KE-lRwVesAAs0faxu0zjFJwCNc6PZNJpgBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-19",
+  "id": "8c5a2964",
+  "full_name": "walidboulanouar/freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "created_at": "2026-12-18T21:55:33.567901+00:00",
+  "status": "pending",
+  "stars_short": "30.3K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "Freefall — открытый голосовой и экранный агент",
+  "intro": "Freefall — голосовой и экранный агент, который работает с OpenAI, Anthropic, Gemini, OpenRouter или локальными моделями. Стримит экран и голос, выполняя задачи на лету.",
+  "features": [
+   "Поддержка OpenAI, Gemini, Claude и локальных моделей",
+   "Стриминг экрана и голоса с быстрым принятием решений",
+   "Версии для macOS, а также превью для Windows и Linux"
+  ],
+  "who": "Разработчикам и пользователям, ищущим open-source агента для ПК",
+  "hashtags": [
+   "aiagent",
+   "opensource",
+   "macos"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Открытая альтернатива OpenAI Skydive. Управляйте компьютером голосом и текстом на macOS, Windows и Linux с любой моделью.",
+  "install": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Freefall — открытый голосовой и экранный агент</b>\n\nFreefall — голосовой и экранный агент, который работает с OpenAI, Anthropic, Gemini, OpenRouter или локальными моделями. Стримит экран и голос, выполняя задачи на лету.\n\n<b>Что умеет:</b>\n• Поддержка OpenAI, Gemini, Claude и локальных моделей\n• Стриминг экрана и голоса с быстрым принятием решений\n• Версии для macOS, а также превью для Windows и Linux\n\n👤 <b>Кому пригодится:</b> Разработчикам и пользователям, ищущим open-source агента для ПК\n\n⭐ 30.3K · Python · MIT\n🔗 <a href=\"https://github.com/walidboulanouar/freefall\">Открыть на GitHub</a>\n\n#aiagent #opensource #macos",
+  "admin_msg_id": 96,
+  "photo_file_id": "AgACAgIAAxkDAANgayWr2B8J_QE0ZRzIWbkxnN4eSncAAs4faxu0zjFJMQOPdx9lHGUBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-19",
+  "id": "93fc8e0d",
+  "full_name": "lymvista/DeskDive",
+  "url": "https://github.com/lymvista/DeskDive",
+  "created_at": "2026-12-18T21:55:55.731129+00:00",
+  "status": "pending",
+  "stars_short": "3.2K",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "title": "DeskDive: быстрая Rust-альтернатива Skydive",
+  "intro": "Представляем DeskDive — легкую open-source альтернативу OpenAI Skydive на Rust для Linux, Windows и macOS без Electron.",
+  "features": [
+   "Захват экрана менее 6 мс и клики за 10–15 мс",
+   "Поддержка DeepSeek, Gemini Live, Ollama и MCP",
+   "Полная автономность или работа через API-ключи"
+  ],
+  "who": "Разработчикам и пользователям локальных AI-агентов и MCP",
+  "hashtags": [
+   "DeskDive",
+   "Rust",
+   "OpenSource"
+  ],
+  "category": "AI-агенты",
+  "card_text": "~17 MB Open-Source инструмент на Rust для управления рабочим столом через AI-модели с задержкой захвата менее 6 мс.",
+  "install": "git clone https://github.com/lymvista/DeskDive.git",
+  "red_flags": "Windows-бинарники пока не имеют официальной цифровой подписи (Authenticode), возможен варнинг SmartScreen. накрутка звёзд?",
+  "caption": "<b>DeskDive: быстрая Rust-альтернатива Skydive</b>\n\nПредставляем DeskDive — легкую open-source альтернативу OpenAI Skydive на Rust для Linux, Windows и macOS без Electron.\n\n<b>Что умеет:</b>\n• Захват экрана менее 6 мс и клики за 10–15 мс\n• Поддержка DeepSeek, Gemini Live, Ollama и MCP\n• Полная автономность или работа через API-ключи\n\n👤 <b>Кому пригодится:</b> Разработчикам и пользователям локальных AI-агентов и MCP\n\n⭐ 3.2K · Rust · Apache-2.0\n🔗 <a href=\"https://github.com/lymvista/DeskDive\">Открыть на GitHub</a>\n\n#DeskDive #Rust #OpenSource",
+  "admin_msg_id": 97,
+  "photo_file_id": "AgACAgIAAxkDAANhayWr7oKBHaxtO9Vk1KmAnEZwTlQAAtAfaxu0zjFJpTE6niwk10MBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-19",
+  "id": "aa63a0bd",
+  "full_name": "tiann/iDroid",
+  "url": "https://github.com/tiann/iDroid",
+  "created_at": "2026-12-18T21:56:13.676526+00:00",
+  "status": "pending",
+  "stars_short": "16.2K",
+  "language": "C++",
+  "license": "GPL-3.0",
+  "title": "iDroid: чистый iOS внутри Android-приложения",
+  "intro": "Инструмент запускает немодифицированный iOS прямо на Android как обычное приложение. Вместо эмуляции используется программа ikernel, перехватывающая системные вызовы через seccomp.",
+  "features": [
+   "Работает нативной скорости на arm64 CPU без рута",
+   "Аппаратное ускорение графики Metal через Vulkan",
+   "Установка нешифрованных .ipa приложений"
+  ],
+  "who": "Разработчики и энтузиасты, желающие запустить iOS на Android",
+  "hashtags": [
+   "android",
+   "ios",
+   "github"
+  ],
+  "category": "Эмуляция",
+  "card_text": "Запускайте немодифицированный iOS на arm64 Android-устройствах без рута, прошивки и эмуляции процессора.",
+  "install": "git clone https://github.com/tiann/iDroid.git",
+  "red_flags": "Проект находится в стадии Work in progress, требует 50 ГБ свободного места, 6–8 ГБ ОЗУ и скачивание прошивки размером около 11 ГБ с серверов Apple. накрутка звёзд?",
+  "caption": "<b>iDroid: чистый iOS внутри Android-приложения</b>\n\nИнструмент запускает немодифицированный iOS прямо на Android как обычное приложение. Вместо эмуляции используется программа ikernel, перехватывающая системные вызовы через seccomp.\n\n<b>Что умеет:</b>\n• Работает нативной скорости на arm64 CPU без рута\n• Аппаратное ускорение графики Metal через Vulkan\n• Установка нешифрованных .ipa приложений\n\n👤 <b>Кому пригодится:</b> Разработчики и энтузиасты, желающие запустить iOS на Android\n\n⭐ 16.2K · C++ · GPL-3.0\n🔗 <a href=\"https://github.com/tiann/iDroid\">Открыть на GitHub</a>\n\n#android #ios #github",
+  "admin_msg_id": 98,
+  "photo_file_id": "AgACAgIAAxkDAANiayWsATbd8TUsSGz6TOXT9v_MthsAAtEfaxu0zjFJiLANcJniZC8BAAMCAAN3AAM9BA"
  }
 ]
