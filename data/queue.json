@@ -2013,5 +2013,129 @@
   "caption": "<b>iDroid: чистый iOS внутри Android-приложения</b>\n\nИнструмент запускает немодифицированный iOS прямо на Android как обычное приложение. Вместо эмуляции используется программа ikernel, перехватывающая системные вызовы через seccomp.\n\n<b>Что умеет:</b>\n• Работает нативной скорости на arm64 CPU без рута\n• Аппаратное ускорение графики Metal через Vulkan\n• Установка нешифрованных .ipa приложений\n\n👤 <b>Кому пригодится:</b> Разработчики и энтузиасты, желающие запустить iOS на Android\n\n⭐ 16.2K · C++ · GPL-3.0\n🔗 <a href=\"https://github.com/tiann/iDroid\">Открыть на GitHub</a>\n\n#android #ios #github",
   "admin_msg_id": 98,
   "photo_file_id": "AgACAgIAAxkDAANiayWsATbd8TUsSGz6TOXT9v_MthsAAtEfaxu0zjFJiLANcJniZC8BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-20",
+  "id": "1a793ccb",
+  "full_name": "nexu-io/opentv",
+  "url": "https://github.com/nexu-io/opentv",
+  "created_at": "2026-12-19T21:42:37.061676+00:00",
+  "status": "pending",
+  "stars_short": "1.6K",
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "title": "OpenTV: Open-source генератор коротких драм",
+  "intro": "OpenTV — локальный инструмент с открытым исходным кодом для создания вирусных коротких сериалов и моушн-комиксов с интеграцией AI-агентов.",
+  "features": [
+   "210+ шаблонов для коротких драм и рекламы",
+   "Управление через Claude Code, Codex и DeepSeek",
+   "Локально-ориентированный Electron-редактор"
+  ],
+  "who": "Создателям контента, видеопродюсерам и разработчикам",
+  "hashtags": [
+   "aivideo",
+   "opensource",
+   "claudecode"
+  ],
+  "category": "Генерация видео",
+  "card_text": "Open-source альтернатива Higgsfield и LibTV с 200+ шаблонами коротких сериалов и комиксов на бесконечном канвасе.",
+  "install": "git clone https://github.com/nexu-io/opentv.git",
+  "red_flags": "",
+  "caption": "<b>OpenTV: Open-source генератор коротких драм</b>\n\nOpenTV — локальный инструмент с открытым исходным кодом для создания вирусных коротких сериалов и моушн-комиксов с интеграцией AI-агентов.\n\n<b>Что умеет:</b>\n• 210+ шаблонов для коротких драм и рекламы\n• Управление через Claude Code, Codex и DeepSeek\n• Локально-ориентированный Electron-редактор\n\n👤 <b>Кому пригодится:</b> Создателям контента, видеопродюсерам и разработчикам\n\n⭐ 1.6K · TypeScript · Apache-2.0\n🔗 <a href=\"https://github.com/nexu-io/opentv\">Открыть на GitHub</a>\n\n#aivideo #opensource #claudecode",
+  "admin_msg_id": 100,
+  "photo_file_id": "AgACAgIAAxkDAANkayb6U8cNbVccATVMncwjPStA_OoAAswlaxuC5DBJHM8Bp3nFBGsBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-20",
+  "id": "7820b0f9",
+  "full_name": "zheznanohana/nekodrop",
+  "url": "https://github.com/zheznanohana/nekodrop",
+  "created_at": "2026-12-19T21:42:57.948404+00:00",
+  "status": "pending",
+  "stars_short": "4.4K",
+  "language": "Rust",
+  "license": "GPL-2.0",
+  "title": "AirDrop и кросс-платформенный обмен на Windows",
+  "intro": "Утилита для Windows, позволяющая принимать и отправлять файлы через AirDrop и другие экосистемные протоколы с помощью встроенного Wi-Fi адаптера.",
+  "features": [
+   "Нативный Apple AirDrop со скоростью до 74.6 MB/s",
+   "Поддержка OPPO Share, Xiaomi Share, Quick Share и LocalSend",
+   "Работает через встроенный Wi-Fi без потери интернета"
+  ],
+  "who": "Владельцам ПК на Windows, которым нужно удобно передавать файлы с iPhone и Android",
+  "hashtags": [
+   "windows",
+   "airdrop",
+   "rust"
+  ],
+  "category": "Утилиты",
+  "card_text": "Нативный AirDrop и другие протоколы передачи файлов на Windows с обычной Wi-Fi карты без отключения интернета.",
+  "install": "git clone https://github.com/zheznanohana/nekodrop.git",
+  "red_flags": "Осторожно: официальный сайт только nekodrop. и GitHub Releases. Сайт — фейк с вирусами.",
+  "caption": "<b>AirDrop и кросс-платформенный обмен на Windows</b>\n\nУтилита для Windows, позволяющая принимать и отправлять файлы через AirDrop и другие экосистемные протоколы с помощью встроенного Wi-Fi адаптера.\n\n<b>Что умеет:</b>\n• Нативный Apple AirDrop со скоростью до 74.6 MB/s\n• Поддержка OPPO Share, Xiaomi Share, Quick Share и LocalSend\n• Работает через встроенный Wi-Fi без потери интернета\n\n👤 <b>Кому пригодится:</b> Владельцам ПК на Windows, которым нужно удобно передавать файлы с iPhone и Android\n\n⭐ 4.4K · Rust · GPL-2.0\n🔗 <a href=\"https://github.com/zheznanohana/nekodrop\">Открыть на GitHub</a>\n\n#windows #airdrop #rust",
+  "admin_msg_id": 101,
+  "photo_file_id": "AgACAgIAAxkDAANlayb6ZUsF3_YLJOt4t4qfk_MRDzcAAs0laxuC5DBJ7S32wqUWuUIBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-20",
+  "id": "2286bf22",
+  "full_name": "xuliang2024/lowb",
+  "url": "https://github.com/xuliang2024/lowb",
+  "created_at": "2026-12-19T21:43:15.670227+00:00",
+  "status": "pending",
+  "stars_short": "710",
+  "language": "TypeScript",
+  "license": "",
+  "title": "Мониторинг цен на AI-сервисы и API",
+  "intro": "Инструмент для поиска выгодных цен на ChatGPT, Claude, Gemini и API-шлюзы. Помогает сравнивать тарифы и отслеживать доступность.",
+  "features": [
+   "Сравнение цен на подписки и API-шлюзы",
+   "История изменения цен за 90 дней",
+   "Встроенный CLI для работы через AI-агентов"
+  ],
+  "who": "Покупателям AI-подписок и разработчикам API",
+  "hashtags": [
+   "ai",
+   "cli",
+   "typescript"
+  ],
+  "category": "AI-инструменты",
+  "card_text": "Агрегатор цен и мониторинг доступности 39 500+ AI-подписок, аккаунтов и API-ретрансляторов с историей за 90 дней.",
+  "install": "git clone https://github.com/xuliang2024/lowb.git",
+  "red_flags": "",
+  "caption": "<b>Мониторинг цен на AI-сервисы и API</b>\n\nИнструмент для поиска выгодных цен на ChatGPT, Claude, Gemini и API-шлюзы. Помогает сравнивать тарифы и отслеживать доступность.\n\n<b>Что умеет:</b>\n• Сравнение цен на подписки и API-шлюзы\n• История изменения цен за 90 дней\n• Встроенный CLI для работы через AI-агентов\n\n👤 <b>Кому пригодится:</b> Покупателям AI-подписок и разработчикам API\n\n⭐ 710 · TypeScript\n🔗 <a href=\"https://github.com/xuliang2024/lowb\">Открыть на GitHub</a>\n\n#ai #cli #typescript",
+  "admin_msg_id": 102,
+  "photo_file_id": "AgACAgIAAxkDAANmayb6h7lNuXSbEpramKZsGvK-8aoAAs4laxuC5DBJe7z0U1gzKn8BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-20",
+  "id": "42819e34",
+  "full_name": "wrong-nebula/sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "created_at": "2026-12-19T21:43:49.921254+00:00",
+  "status": "pending",
+  "stars_short": "33.1K",
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "title": "Sculta: 3D-моделирование для AI-агентов",
+  "intro": "Компактный Rust-движок для 3D-моделирования, созданный специально для AI-агентов как альтернатива громоздкому headless Blender.",
+  "features": [
+   "Декларативный язык Sculta-Pipe с селекторами",
+   "Строгие CSG-булевы операции и экспорт в GLB, STEP, 3MF",
+   "Встроенный без GPU студийный рендерер и MCP-сервер"
+  ],
+  "who": "Разработчикам AI-агентов и инженерам, автоматизирующим 3D-дизайн",
+  "hashtags": [
+   "Rust",
+   "3D",
+   "AIAgents"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Быстрый движок 3D-моделирования на Rust для AI-агентов, заменяющий headless Blender. CLI, WASM и MCP-сервер.",
+  "install": "git clone https://github.com/wrong-nebula/sculta.git\ncd sculta\ncargo build --release",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Sculta: 3D-моделирование для AI-агентов</b>\n\nКомпактный Rust-движок для 3D-моделирования, созданный специально для AI-агентов как альтернатива громоздкому headless Blender.\n\n<b>Что умеет:</b>\n• Декларативный язык Sculta-Pipe с селекторами\n• Строгие CSG-булевы операции и экспорт в GLB, STEP, 3MF\n• Встроенный без GPU студийный рендерер и MCP-сервер\n\n👤 <b>Кому пригодится:</b> Разработчикам AI-агентов и инженерам, автоматизирующим 3D-дизайн\n\n⭐ 33.1K · Rust · GPL-3.0\n🔗 <a href=\"https://github.com/wrong-nebula/sculta\">Открыть на GitHub</a>\n\n#Rust #3D #AIAgents",
+  "admin_msg_id": 103,
+  "photo_file_id": "AgACAgIAAxkDAANnayb6maJYppJ9yjsZliScHFdIkNIAAs8laxuC5DBJfx8JtYo2ouwBAAMCAAN3AAM9BA"
  }
 ]
