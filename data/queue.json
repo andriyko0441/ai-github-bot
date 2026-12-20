@@ -2137,5 +2137,129 @@
   "caption": "<b>Sculta: 3D-моделирование для AI-агентов</b>\n\nКомпактный Rust-движок для 3D-моделирования, созданный специально для AI-агентов как альтернатива громоздкому headless Blender.\n\n<b>Что умеет:</b>\n• Декларативный язык Sculta-Pipe с селекторами\n• Строгие CSG-булевы операции и экспорт в GLB, STEP, 3MF\n• Встроенный без GPU студийный рендерер и MCP-сервер\n\n👤 <b>Кому пригодится:</b> Разработчикам AI-агентов и инженерам, автоматизирующим 3D-дизайн\n\n⭐ 33.1K · Rust · GPL-3.0\n🔗 <a href=\"https://github.com/wrong-nebula/sculta\">Открыть на GitHub</a>\n\n#Rust #3D #AIAgents",
   "admin_msg_id": 103,
   "photo_file_id": "AgACAgIAAxkDAANnayb6maJYppJ9yjsZliScHFdIkNIAAs8laxuC5DBJfx8JtYo2ouwBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-21",
+  "id": "2d9f02d7",
+  "full_name": "codeWithNitish01/OpenUltron",
+  "url": "https://github.com/codeWithNitish01/OpenUltron",
+  "created_at": "2026-12-20T20:19:17.556764+00:00",
+  "status": "pending",
+  "stars_short": "2.3K",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "title": "Open Ultron: голосовой AI-ассистент для ПК",
+  "intro": "Open Ultron — это бесплатный open-source проект для Windows, объединяющий голосовой ассистент и AI-пилот, способный управлять вашим компьютером.",
+  "features": [
+   "Офлайн активация по слову «Ultron» и Voice ID",
+   "Режим Pilot: управление мышью, окнами и браузером",
+   "Работа с бесплатными API или локально через Ollama"
+  ],
+  "who": "Тем, кто хочет бесплатный голосовой AI-контроль для Windows с фокусом на приватность",
+  "hashtags": [
+   "OpenUltron",
+   "VoiceAssistant",
+   "Windows"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Бесплатный open-source голосовой помощник и AI-пилот для Windows 10/11, который управляет ПК по голосу и распознает только вас.",
+  "install": "git clone https://github.com/codeWithNitish01/OpenUltron.git",
+  "red_flags": "",
+  "caption": "<b>Open Ultron: голосовой AI-ассистент для ПК</b>\n\nOpen Ultron — это бесплатный open-source проект для Windows, объединяющий голосовой ассистент и AI-пилот, способный управлять вашим компьютером.\n\n<b>Что умеет:</b>\n• Офлайн активация по слову «Ultron» и Voice ID\n• Режим Pilot: управление мышью, окнами и браузером\n• Работа с бесплатными API или локально через Ollama\n\n👤 <b>Кому пригодится:</b> Тем, кто хочет бесплатный голосовой AI-контроль для Windows с фокусом на приватность\n\n⭐ 2.3K · Python · Apache-2.0\n🔗 <a href=\"https://github.com/codeWithNitish01/OpenUltron\">Открыть на GitHub</a>\n\n#OpenUltron #VoiceAssistant #Windows",
+  "admin_msg_id": 106,
+  "photo_file_id": "AgACAgIAAxkDAANqayg4SKRTaIOk1xBnO9IORXW8OXQAArojaxsc1UBJw-Wpgu9cYcABAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-21",
+  "id": "056d62a6",
+  "full_name": "RitOnchain/opentick",
+  "url": "https://github.com/RitOnchain/opentick",
+  "created_at": "2026-12-20T20:19:35.692135+00:00",
+  "status": "pending",
+  "stars_short": "952",
+  "language": "HTML",
+  "license": "MIT",
+  "title": "OpenTick: легкая замена TradingView",
+  "intro": "OpenTick — это легковесный open-source аналог TradingView в одном бинарнике, написанный на языке Rattle от Anthropic.",
+  "features": [
+   "8 таймфреймов и 8 индикаторов",
+   "Симуляция торговли с депозитом $100k",
+   "Оповещения о цене и биржевой стакан"
+  ],
+  "who": "Трейдерам и разработчикам, ищущим легкий инструмент для графиков.",
+  "hashtags": [
+   "opentick",
+   "tradingview",
+   "anthropic"
+  ],
+  "category": "Трейдинг инструменты",
+  "card_text": "Open-source терминал на Rattle: весит 130 КБ, потребляет ~8 МБ RAM, без зависимостей и ключей API.",
+  "install": "git clone https://github.com/RitOnchain/opentick.git",
+  "red_flags": "Для сборки нативной версии требуется компиляция Rattle (занимает 4-6 часов и требует 32 GiB RAM). накрутка звёзд?",
+  "caption": "<b>OpenTick: легкая замена TradingView</b>\n\nOpenTick — это легковесный open-source аналог TradingView в одном бинарнике, написанный на языке Rattle от Anthropic.\n\n<b>Что умеет:</b>\n• 8 таймфреймов и 8 индикаторов\n• Симуляция торговли с депозитом $100k\n• Оповещения о цене и биржевой стакан\n\n👤 <b>Кому пригодится:</b> Трейдерам и разработчикам, ищущим легкий инструмент для графиков.\n\n⭐ 952 · HTML · MIT\n🔗 <a href=\"https://github.com/RitOnchain/opentick\">Открыть на GitHub</a>\n\n#opentick #tradingview #anthropic",
+  "admin_msg_id": 107,
+  "photo_file_id": "AgACAgIAAxkDAANrayg4Wh_uWASV9LO355eMBU7PmlMAArwjaxsc1UBJxIEvZneNDGYBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-21",
+  "id": "91c378c7",
+  "full_name": "gogoymh/ontology-anything",
+  "url": "https://github.com/gogoymh/ontology-anything",
+  "created_at": "2026-12-20T20:19:53.234698+00:00",
+  "status": "pending",
+  "stars_short": "1.5K",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "title": "Ontology Anything: данные в онтологии",
+  "intro": "Инструмент на Rust превращает любые данные (текст, PDF, медиа) в структурированные онтологии и графы знаний с подтверждением фактов из источника.",
+  "features": [
+   "Поддержка текста, документов, картинок, аудио и видео",
+   "Экспорт в JSON-LD, Neo4j, Turtle, GraphML, Mermaid и MCP",
+   "Проверка фактов: модель сохраняет только то, что найдено в источнике"
+  ],
+  "who": "Разработчикам RAG, AI-агентов и систем управления знаниями",
+  "hashtags": [
+   "Rust",
+   "KnowledgeGraph",
+   "AI"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Превращайте текст, документы, аудио и видео в верифицированные графы знаний на Rust с привязкой к источникам.",
+  "install": "git clone https://github.com/gogoymh/ontology-anything.git",
+  "red_flags": "",
+  "caption": "<b>Ontology Anything: данные в онтологии</b>\n\nИнструмент на Rust превращает любые данные (текст, PDF, медиа) в структурированные онтологии и графы знаний с подтверждением фактов из источника.\n\n<b>Что умеет:</b>\n• Поддержка текста, документов, картинок, аудио и видео\n• Экспорт в JSON-LD, Neo4j, Turtle, GraphML, Mermaid и MCP\n• Проверка фактов: модель сохраняет только то, что найдено в источнике\n\n👤 <b>Кому пригодится:</b> Разработчикам RAG, AI-агентов и систем управления знаниями\n\n⭐ 1.5K · Rust · Apache-2.0\n🔗 <a href=\"https://github.com/gogoymh/ontology-anything\">Открыть на GitHub</a>\n\n#Rust #KnowledgeGraph #AI",
+  "admin_msg_id": 108,
+  "photo_file_id": "AgACAgIAAxkDAANsayg4bGYrSw5oz5IH1WguXpOSRSgAAr0jaxsc1UBJnISqMgABogi2AQADAgADdwADPQQ"
+ },
+ {
+  "publish_from": "2026-12-21",
+  "id": "6406643e",
+  "full_name": "Bndrwe/bob",
+  "url": "https://github.com/Bndrwe/bob",
+  "created_at": "2026-12-20T20:20:11.211796+00:00",
+  "status": "pending",
+  "stars_short": "2.3K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "Bob: 3D-моделирование и рендер для ИИ-агентов",
+  "intro": "Инструмент для AI-агентов, которые могут писать скрипты, проверять свои ошибки по детальным отчетам и собирать 3D-модели, картинки или видео.",
+  "features": [
+   "Один бинарник на 1.1 МБ без зависимостей",
+   "Быстрый процессорный path-tracer с фотореализмом",
+   "Работа из терминала или как MCP-сервер"
+  ],
+  "who": "Разработчикам ИИ-агентов и тем, кто генерирует 3D через LLM.",
+  "hashtags": [
+   "ai",
+   "3d",
+   "agents"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Миниатюрный движок для создания 3D-моделей, освещения и path-tracing силами ИИ-агентов по текстовому запросу.",
+  "install": "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Bob: 3D-моделирование и рендер для ИИ-агентов</b>\n\nИнструмент для AI-агентов, которые могут писать скрипты, проверять свои ошибки по детальным отчетам и собирать 3D-модели, картинки или видео.\n\n<b>Что умеет:</b>\n• Один бинарник на 1.1 МБ без зависимостей\n• Быстрый процессорный path-tracer с фотореализмом\n• Работа из терминала или как MCP-сервер\n\n👤 <b>Кому пригодится:</b> Разработчикам ИИ-агентов и тем, кто генерирует 3D через LLM.\n\n⭐ 2.3K · Python · MIT\n🔗 <a href=\"https://github.com/Bndrwe/bob\">Открыть на GitHub</a>\n\n#ai #3d #agents",
+  "admin_msg_id": 109,
+  "photo_file_id": "AgACAgIAAxkDAANtayg4ftBfx_V-RAbjFs4v5UGwkv8AAr4jaxsc1UBJ2aasHXqGawwBAAMCAAN3AAM9BA"
  }
 ]
