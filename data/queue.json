@@ -2478,5 +2478,129 @@
   "caption": "<b>Tern: нативный терминал без Electron</b>\n\nTern — это мультиплексорный терминал на собственном нативном движке Stencil Labs, написанный на Rust. Сессии живут отдельно от окон и не теряются при перезагрузке.\n\n<b>Что умеет:</b>\n• Сессии переживают закрытие окон и перезагрузку\n• Поддержка macOS, Linux, Windows, мобильных ОС и браузера\n• Встроенные блоки для git, диаграмм, кода и AI-чатов\n\n👤 <b>Кому пригодится:</b> Разработчикам и системным инженерам, ценящим скорость терминала\n\n⭐ 3K · Rust · MIT\n🔗 <a href=\"https://github.com/stencil-hq/tern\">Открыть на GitHub</a>\n\n#terminal #rust #devtools",
   "admin_msg_id": 118,
   "photo_file_id": "AgACAgIAAxkDAAN2aywrbhdrttBH4gT8Ql70a6u1fBEAAgMsaxsMOmBJ5YiuyMl0yYwBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "b72162c4",
+  "full_name": "loperdev/wingsuit",
+  "url": "https://github.com/loperdev/wingsuit",
+  "created_at": "2026-12-23T21:57:38.203399+00:00",
+  "status": "pending",
+  "stars_short": "572",
+  "language": "Swift",
+  "license": "MIT",
+  "title": "Wingsuit: голосовое управление и AI-агент для Mac",
+  "intro": "Wingsuit — это открытая альтернатива OpenAI Skydive для macOS. Управляйте Mac голосом, автоматизируйте рутину и работайте с любыми AI-моделями.",
+  "features": [
+   "Голосовое управление приложениями и окнами без AI",
+   "Сложные задачи в браузере и документах через AI",
+   "Поддержка Claude, OpenAI, OpenRouter и локальных моделей"
+  ],
+  "who": "Владельцам Mac на Apple Silicon, ценящим автоматизацию и приватность.",
+  "hashtags": [
+   "macos",
+   "aiagent",
+   "opensource"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Open-source AI-агент для macOS. Управляйте Mac голосом, автоматизируйте задачи в реальных приложениях с Claude, OpenAI или локальными моделями.",
+  "install": "git clone https://github.com/loperdev/wingsuit && cd wingsuit",
+  "red_flags": "",
+  "caption": "<b>Wingsuit: голосовое управление и AI-агент для Mac</b>\n\nWingsuit — это открытая альтернатива OpenAI Skydive для macOS. Управляйте Mac голосом, автоматизируйте рутину и работайте с любыми AI-моделями.\n\n<b>Что умеет:</b>\n• Голосовое управление приложениями и окнами без AI\n• Сложные задачи в браузере и документах через AI\n• Поддержка Claude, OpenAI, OpenRouter и локальных моделей\n\n👤 <b>Кому пригодится:</b> Владельцам Mac на Apple Silicon, ценящим автоматизацию и приватность.\n\n⭐ 572 · Swift · MIT\n🔗 <a href=\"https://github.com/loperdev/wingsuit\">Открыть на GitHub</a>\n\n#macos #aiagent #opensource",
+  "admin_msg_id": 119,
+  "photo_file_id": "AgACAgIAAxkDAAN3ayxD1SSjZBs13oGcpImykQr7LhUAAjwsaxsMOmBJnThc5I3OtdABAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "009066f4",
+  "full_name": "HyunSeob/droidpod",
+  "url": "https://github.com/HyunSeob/droidpod",
+  "created_at": "2026-12-23T21:57:56.637977+00:00",
+  "status": "pending",
+  "stars_short": "924",
+  "language": "Java",
+  "license": "MIT",
+  "title": "DroidPod: преврати Android в удаленный MCP-сервер",
+  "intro": "Инструмент превращает ненужный Android-смартфон в удаленный MCP-сервер. Позволяет AI-агенту открывать приложения, читать экран и отвечать на уведомления.",
+  "features": [
+   "Чтение и суммирование уведомлений",
+   "Запуск нативных приложений и поиск бронирований",
+   "Отправка быстрых и inline-ответов в чатах"
+  ],
+  "who": "Разработчикам и энтузиастам, создающим AI-агентов с интеграцией реального телефона.",
+  "hashtags": [
+   "AI",
+   "Android",
+   "MCP"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Превратите старый Android в удаленный MCP-сервер для AI-агента. Один APK, без ПК и рута.",
+  "install": "git clone https://github.com/HyunSeob/droidpod.git",
+  "red_flags": "",
+  "caption": "<b>DroidPod: преврати Android в удаленный MCP-сервер</b>\n\nИнструмент превращает ненужный Android-смартфон в удаленный MCP-сервер. Позволяет AI-агенту открывать приложения, читать экран и отвечать на уведомления.\n\n<b>Что умеет:</b>\n• Чтение и суммирование уведомлений\n• Запуск нативных приложений и поиск бронирований\n• Отправка быстрых и inline-ответов в чатах\n\n👤 <b>Кому пригодится:</b> Разработчикам и энтузиастам, создающим AI-агентов с интеграцией реального телефона.\n\n⭐ 924 · Java · MIT\n🔗 <a href=\"https://github.com/HyunSeob/droidpod\">Открыть на GitHub</a>\n\n#AI #Android #MCP",
+  "admin_msg_id": 120,
+  "photo_file_id": "AgACAgIAAxkDAAN4ayxD56jDIplS8_vW2pJ7tG2I8-kAAj0saxsMOmBJOs1R7u9lVlUBAAMCAAN5AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "bf4c17ff",
+  "full_name": "Hajimi0721owo/HachiMic",
+  "url": "https://github.com/Hajimi0721owo/HachiMic",
+  "created_at": "2026-12-23T21:58:15.082632+00:00",
+  "status": "pending",
+  "stars_short": "236",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "title": "HachiMic — локальная студия озвучки для AI",
+  "intro": "HachiMic — локальная звуковая студия для ваших AI-агентов. Позволяет клонировать голоса, озвучивать текст по фразам и общаться голосом прямо на компьютере.",
+  "features": [
+   "Клонирование голоса и озвучка по предложениям",
+   "Поддержка Mac MLX и Windows CUDA",
+   "Интеграция с локальными AI-агентами"
+  ],
+  "who": "Разработчикам, создателям контента и пользователям AI-агентов",
+  "hashtags": [
+   "LocalAI",
+   "TTS",
+   "VoiceCloning"
+  ],
+  "category": "Локальные нейросети",
+  "card_text": "Локальная студия звука для AI Agent: клонирование голоса, озвучка по предложениям и реалтайм-диалоги на Mac MLX и Win CUDA.",
+  "install": "./voice setup",
+  "red_flags": "",
+  "caption": "<b>HachiMic — локальная студия озвучки для AI</b>\n\nHachiMic — локальная звуковая студия для ваших AI-агентов. Позволяет клонировать голоса, озвучивать текст по фразам и общаться голосом прямо на компьютере.\n\n<b>Что умеет:</b>\n• Клонирование голоса и озвучка по предложениям\n• Поддержка Mac MLX и Windows CUDA\n• Интеграция с локальными AI-агентами\n\n👤 <b>Кому пригодится:</b> Разработчикам, создателям контента и пользователям AI-агентов\n\n⭐ 236 · Python · Apache-2.0\n🔗 <a href=\"https://github.com/Hajimi0721owo/HachiMic\">Открыть на GitHub</a>\n\n#LocalAI #TTS #VoiceCloning",
+  "admin_msg_id": 121,
+  "photo_file_id": "AgACAgIAAxkDAAN5ayxD-qJh8eWnnodiirDfnmuCYPsAAj4saxsMOmBJkicEUpc0UioBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "a3414267",
+  "full_name": "Eynnzerr/TelemetryCleaner",
+  "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+  "created_at": "2026-12-23T21:58:34.051271+00:00",
+  "status": "pending",
+  "stars_short": "11.2K",
+  "language": "Kotlin",
+  "license": "MIT",
+  "title": "Очистка телеметрии Android без Root",
+  "intro": "TelemetryCleaner помогает обнаружить и удалить скрытые компоненты китайских прошивок, собирающие данные без ведома пользователя.",
+  "features": [
+   "Сканирование операторских компонентов и их прав",
+   "Работа через Shizuku без получения Root-прав",
+   "Поддержка Dhizuku для обхода защиты прошивок"
+  ],
+  "who": "Владельцам смартфонов с китайскими прошивками Android",
+  "hashtags": [
+   "Android",
+   "Kotlin",
+   "OpenSource"
+  ],
+  "category": "Android",
+  "card_text": "Инструмент для поиска и удаления предустановленных операторских компонентов и модулей сбора данных на Android.",
+  "install": "git clone https://github.com/Eynnzerr/TelemetryCleaner.git",
+  "red_flags": "Для работы требует Shizuku или Root, а также удаления системных компонентов, что может затронуть работу некоторых функций прошивки.",
+  "caption": "<b>Очистка телеметрии Android без Root</b>\n\nTelemetryCleaner помогает обнаружить и удалить скрытые компоненты китайских прошивок, собирающие данные без ведома пользователя.\n\n<b>Что умеет:</b>\n• Сканирование операторских компонентов и их прав\n• Работа через Shizuku без получения Root-прав\n• Поддержка Dhizuku для обхода защиты прошивок\n\n👤 <b>Кому пригодится:</b> Владельцам смартфонов с китайскими прошивками Android\n\n⭐ 11.2K · Kotlin · MIT\n🔗 <a href=\"https://github.com/Eynnzerr/TelemetryCleaner\">Открыть на GitHub</a>\n\n#Android #Kotlin #OpenSource",
+  "admin_msg_id": 122,
+  "photo_file_id": "AgACAgIAAxkDAAN6ayxEDe-KXxxhEEsLoXhjtr3yFRAAAj8saxsMOmBJ5gPXGFZGZWsBAAMCAAN3AAM9BA"
  }
 ]
