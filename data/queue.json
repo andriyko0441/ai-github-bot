@@ -2385,5 +2385,98 @@
   "caption": "<b>Chotu-TTS: Стриминговый движок речи на 1 МБ</b>\n\nВстречайте Chotu-TTS — миниатюрную модель генерации речи для английского языка. Весит всего 0.99 МБ и работает на одном ядре CPU без GPU.\n\n<b>Что умеет:</b>\n• Вес модели всего 0.99 МБ\n• В 100 раз быстрее реального времени на CPU\n• Потоковый вывод аудио в браузере через ONNX и WASM\n\n👤 <b>Кому пригодится:</b> Разработчикам голосовых ИИ-агентов и встраиваемых систем\n\n⭐ 292 · JavaScript · Apache-2.0\n🔗 <a href=\"https://github.com/zhu-j-faceonlive/Chotu-TTS\">Открыть на GitHub</a>\n\n#TTS #ONNX #EdgeAI",
   "admin_msg_id": 114,
   "photo_file_id": "AgACAgIAAxkDAANyayrrwfBr3GUbHxqXoJQ1GanKNgcAAh4uaxtYBFlJKRdFs2nAoCUBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "2f44c0be",
+  "full_name": "gmidave/ai-motion-studio",
+  "url": "https://github.com/gmidave/ai-motion-studio",
+  "created_at": "2026-12-23T20:12:52.818687+00:00",
+  "status": "pending",
+  "stars_short": "487",
+  "language": "Shell",
+  "license": "",
+  "title": "AI Motion Studio: Студия моушн-дизайна для ИИ-агентов",
+  "intro": "Инструментарий объединяет 38 открытых проектов для моушн-дизайна и 3D в единую управляемую среду с правилами маршрутизации для агентов.",
+  "features": [
+   "6 модульных навыков для видео, 3D и аудио",
+   "Правила маршрутизации для агентов Claude Code и Cursor",
+   "Модульный установщик с профилями от core до all"
+  ],
+  "who": "Разработчикам и дизайнерам, использующим ИИ-агентов для генерации контента",
+  "hashtags": [
+   "aimotion",
+   "codingagents",
+   "motiongraphics"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Комплект из 38 open-source инструментов для видео, 3D, CAD и аудио, настроенный для работы с агентами вроде Claude Code и Cursor.",
+  "install": "git clone https://github.com/gmidave/ai-motion-studio.git",
+  "red_flags": "",
+  "caption": "<b>AI Motion Studio: Студия моушн-дизайна для ИИ-агентов</b>\n\nИнструментарий объединяет 38 открытых проектов для моушн-дизайна и 3D в единую управляемую среду с правилами маршрутизации для агентов.\n\n<b>Что умеет:</b>\n• 6 модульных навыков для видео, 3D и аудио\n• Правила маршрутизации для агентов Claude Code и Cursor\n• Модульный установщик с профилями от core до all\n\n👤 <b>Кому пригодится:</b> Разработчикам и дизайнерам, использующим ИИ-агентов для генерации контента\n\n⭐ 487 · Shell\n🔗 <a href=\"https://github.com/gmidave/ai-motion-studio\">Открыть на GitHub</a>\n\n#aimotion #codingagents #motiongraphics",
+  "admin_msg_id": 116,
+  "photo_file_id": "AgACAgIAAxkDAAN0aywrSL55chLHs3AQtwgXlaKV1x0AAgEsaxsMOmBJkCuWLaH3m80BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "a91f4abd",
+  "full_name": "Goblinmine/homelab-diagram",
+  "url": "https://github.com/Goblinmine/homelab-diagram",
+  "created_at": "2026-12-23T20:13:12.664145+00:00",
+  "status": "pending",
+  "stars_short": "3.7K",
+  "language": "C#",
+  "license": "MIT",
+  "title": "Редактор сетевых диаграмм homelab",
+  "intro": "Инструмент для создания схем домашней сети, который понимает структуру свитчей, VLAN и виртуальных машин. Диаграмму можно составить вручную, через AI или импортировать из сканирования.",
+  "features": [
+   "Интервью с AI для создания проекта",
+   "Подключение через MCP для сборки в браузере",
+   "Импорт из CSV, JSON и inventory.yaml"
+  ],
+  "who": "Администраторам домашних сетей и инженерам",
+  "hashtags": [
+   "homelab",
+   "network",
+   "blazor"
+  ],
+  "category": "Сети и DevOps",
+  "card_text": "Браузерный редактор сетевых диаграмм для домашней лаборатории с поддержкой AI, портов свитчей, VLAN и Proxmox.",
+  "install": "git clone https://github.com/Goblinmine/homelab-diagram.git",
+  "red_flags": "",
+  "caption": "<b>Редактор сетевых диаграмм homelab</b>\n\nИнструмент для создания схем домашней сети, который понимает структуру свитчей, VLAN и виртуальных машин. Диаграмму можно составить вручную, через AI или импортировать из сканирования.\n\n<b>Что умеет:</b>\n• Интервью с AI для создания проекта\n• Подключение через MCP для сборки в браузере\n• Импорт из CSV, JSON и inventory.yaml\n\n👤 <b>Кому пригодится:</b> Администраторам домашних сетей и инженерам\n\n⭐ 3.7K · C# · MIT\n🔗 <a href=\"https://github.com/Goblinmine/homelab-diagram\">Открыть на GitHub</a>\n\n#homelab #network #blazor",
+  "admin_msg_id": 117,
+  "photo_file_id": "AgACAgIAAxkDAAN1aywrXCAdi1EgRMsnIiMg1FmomnUAAgIsaxsMOmBJ-S_E3CN5MIkBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-24",
+  "id": "367fbac6",
+  "full_name": "stencil-hq/tern",
+  "url": "https://github.com/stencil-hq/tern",
+  "created_at": "2026-12-23T20:13:30.714740+00:00",
+  "status": "pending",
+  "stars_short": "3K",
+  "language": "Rust",
+  "license": "MIT",
+  "title": "Tern: нативный терминал без Electron",
+  "intro": "Tern — это мультиплексорный терминал на собственном нативном движке Stencil Labs, написанный на Rust. Сессии живут отдельно от окон и не теряются при перезагрузке.",
+  "features": [
+   "Сессии переживают закрытие окон и перезагрузку",
+   "Поддержка macOS, Linux, Windows, мобильных ОС и браузера",
+   "Встроенные блоки для git, диаграмм, кода и AI-чатов"
+  ],
+  "who": "Разработчикам и системным инженерам, ценящим скорость терминала",
+  "hashtags": [
+   "terminal",
+   "rust",
+   "devtools"
+  ],
+  "category": "Инструменты разработчика",
+  "card_text": "Терминал нового поколения на Rust с GPU-рендерером, мультиплексором и встроенными AI-агентами.",
+  "install": "curl -fsSL https://stencil.so/tern.sh | sh",
+  "red_flags": "",
+  "caption": "<b>Tern: нативный терминал без Electron</b>\n\nTern — это мультиплексорный терминал на собственном нативном движке Stencil Labs, написанный на Rust. Сессии живут отдельно от окон и не теряются при перезагрузке.\n\n<b>Что умеет:</b>\n• Сессии переживают закрытие окон и перезагрузку\n• Поддержка macOS, Linux, Windows, мобильных ОС и браузера\n• Встроенные блоки для git, диаграмм, кода и AI-чатов\n\n👤 <b>Кому пригодится:</b> Разработчикам и системным инженерам, ценящим скорость терминала\n\n⭐ 3K · Rust · MIT\n🔗 <a href=\"https://github.com/stencil-hq/tern\">Открыть на GitHub</a>\n\n#terminal #rust #devtools",
+  "admin_msg_id": 118,
+  "photo_file_id": "AgACAgIAAxkDAAN2aywrbhdrttBH4gT8Ql70a6u1fBEAAgMsaxsMOmBJ5YiuyMl0yYwBAAMCAAN3AAM9BA"
  }
 ]
