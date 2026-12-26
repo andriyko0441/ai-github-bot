@@ -2850,5 +2850,129 @@
   "caption": "<b>Freehand от Microsoft: агент для сильных моделей</b>\n\nFreehand — это агентный каркас от Microsoft, который передает все решения самой модели, оставляя ей лишь один bash-инструмент.\n\n<b>Что умеет:</b>\n• Один bash-инструмент и промпт на ~200 слов\n• Модель самостоятельно управляет своим контекстом\n• Поддержка терминала, веб-интерфейса и CLI\n\n👤 <b>Кому пригодится:</b> Разработчикам, использующим сильные языковые модели\n\n⭐ 14.6K · Python · MIT\n🔗 <a href=\"https://github.com/microsoft/FreeHand\">Открыть на GitHub</a>\n\n#aiagents #microsoft #python",
   "admin_msg_id": 132,
   "photo_file_id": "AgACAgIAAxkDAAOEay7qmFULj3823v-s-mi8xFhrBgUAAj4qaxvhOHhJF4KjDWmSnIEBAAMCAAN5AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-27",
+  "id": "ed699ecb",
+  "full_name": "tarpetos/mimvox",
+  "url": "https://github.com/tarpetos/mimvox",
+  "created_at": "2026-12-26T20:34:58.295473+00:00",
+  "status": "pending",
+  "stars_short": "2.8K",
+  "language": "Rust",
+  "license": "",
+  "title": "Mimvox: локальное клонирование голоса",
+  "intro": "Десктопное приложение для локального клонирования голоса и генерации речи на 70 языках прямо на вашем компьютере.",
+  "features": [
+   "Обучение модели по вашим записям",
+   "Генерация речи на 70 языках",
+   "Полностью локальная работа без облака"
+  ],
+  "who": "Авторам контента, разработчикам и любителям локальных ИИ-инструментов.",
+  "hashtags": [
+   "mimvox",
+   "voicecloning",
+   "tts"
+  ],
+  "category": "Локальные нейросети",
+  "card_text": "Клонируйте свой голос локально на компьютере, озвучивайте тексты на 70 языках и дублируйте видео без отправки данных в облако.",
+  "install": "git clone https://github.com/tarpetos/mimvox.git",
+  "red_flags": "",
+  "caption": "<b>Mimvox: локальное клонирование голоса</b>\n\nДесктопное приложение для локального клонирования голоса и генерации речи на 70 языках прямо на вашем компьютере.\n\n<b>Что умеет:</b>\n• Обучение модели по вашим записям\n• Генерация речи на 70 языках\n• Полностью локальная работа без облака\n\n👤 <b>Кому пригодится:</b> Авторам контента, разработчикам и любителям локальных ИИ-инструментов.\n\n⭐ 2.8K · Rust\n🔗 <a href=\"https://github.com/tarpetos/mimvox\">Открыть на GitHub</a>\n\n#mimvox #voicecloning #tts",
+  "admin_msg_id": 134,
+  "photo_file_id": "AgACAgIAAxkDAAOGazAk9igQY2VwO_IoNw526Mz2T6IAAuY5axu-vIBJUKXo4To5M7UBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-27",
+  "id": "1cb9efa4",
+  "full_name": "NVlabs/nanolize",
+  "url": "https://github.com/NVlabs/nanolize",
+  "created_at": "2026-12-26T20:35:17.016103+00:00",
+  "status": "pending",
+  "stars_short": "3.6K",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "title": "Nanolize: AI-агенты для создания видео",
+  "intro": "Nanolize от NVlabs превращает текстовые описания в полноценные видео через генерацию кода для Blender и работу AI-агентов.",
+  "features": [
+   "Превращает бриф в фильм через код",
+   "Координирует агентов для сборки сцен",
+   "Включает Python-ядро, CLI и MCP"
+  ],
+  "who": "Разработчикам и исследователям мультиагентных систем.",
+  "hashtags": [
+   "AI",
+   "Python",
+   "OpenSource"
+  ],
+  "category": "Генерация видео",
+  "card_text": "Инструмент от NVlabs для превращения текстовых брифгов в видеоролики через код с помощью ИИ-агентов.",
+  "install": "git clone https://github.com/NVlabs/nanolize.git",
+  "red_flags": "",
+  "caption": "<b>Nanolize: AI-агенты для создания видео</b>\n\nNanolize от NVlabs превращает текстовые описания в полноценные видео через генерацию кода для Blender и работу AI-агентов.\n\n<b>Что умеет:</b>\n• Превращает бриф в фильм через код\n• Координирует агентов для сборки сцен\n• Включает Python-ядро, CLI и MCP\n\n👤 <b>Кому пригодится:</b> Разработчикам и исследователям мультиагентных систем.\n\n⭐ 3.6K · Python · Apache-2.0\n🔗 <a href=\"https://github.com/NVlabs/nanolize\">Открыть на GitHub</a>\n\n#AI #Python #OpenSource",
+  "admin_msg_id": 135,
+  "photo_file_id": "AgACAgIAAxkDAAOHazAlCMqYUwM36GAnPVdTQqLwsZAAAuc5axu-vIBJCP7wRdbdWN0BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-27",
+  "id": "8964b6cb",
+  "full_name": "pingdotgg/t3os",
+  "url": "https://github.com/pingdotgg/t3os",
+  "created_at": "2026-12-26T20:35:36.033984+00:00",
+  "status": "pending",
+  "stars_short": "1.3K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "t3os: безголовая ОС для ИИ-агентов",
+  "intro": "Ранняя альфа-версия ОС от создателя T3, оптимизированная специально под нужды ИИ-агентов (Claude Code, Codex, T3 Code) на отдельном ПК.",
+  "features": [
+   "Полный контроль агентов с правами sudo без пароля",
+   "Автоматическая установка через T3 Code, Claude Code или Codex",
+   "Авторестарт после сбоев и работа в headless-режиме"
+  ],
+  "who": "Разработчикам, использующим ИИ-агентов на отдельном запасном ПК",
+  "hashtags": [
+   "aiagents",
+   "claudecode",
+   "selfhosted"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Специальная ОС на базе Ubuntu 26.04 для автономной работы ИИ-агентов без ручных подтверждений и ошибок прав доступа.",
+  "install": "git clone https://github.com/pingdotgg/t3os.git",
+  "red_flags": "Установщик полностью стирает выбранный диск на запасном ПК и не поддерживает шифрование диска.",
+  "caption": "<b>t3os: безголовая ОС для ИИ-агентов</b>\n\nРанняя альфа-версия ОС от создателя T3, оптимизированная специально под нужды ИИ-агентов (Claude Code, Codex, T3 Code) на отдельном ПК.\n\n<b>Что умеет:</b>\n• Полный контроль агентов с правами sudo без пароля\n• Автоматическая установка через T3 Code, Claude Code или Codex\n• Авторестарт после сбоев и работа в headless-режиме\n\n👤 <b>Кому пригодится:</b> Разработчикам, использующим ИИ-агентов на отдельном запасном ПК\n\n⭐ 1.3K · Python · MIT\n🔗 <a href=\"https://github.com/pingdotgg/t3os\">Открыть на GitHub</a>\n\n#aiagents #claudecode #selfhosted",
+  "admin_msg_id": 136,
+  "photo_file_id": "AgACAgIAAxkDAAOIazAlG0X-ELeaU_NWaZtnJItFmsMAAug5axu-vIBJUAPIrdk0zc8BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2026-12-27",
+  "id": "485b8533",
+  "full_name": "sybil-solutions/inference-optimisation-skill",
+  "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+  "created_at": "2026-12-26T20:35:53.796199+00:00",
+  "status": "pending",
+  "stars_short": "3.9K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "Оптимизация скорости локальных LLM",
+  "intro": "Скилл для агентов (Claude Code и др.), помогающий методами холм-клаймбинга разгонять скорость локальных LLM под любые задачи.",
+  "features": [
+   "Расчет теоретического предела скорости железа",
+   "Бенчмаркинг детекции регрессий и памяти",
+   "Интервальные контроли и логирование сбоев"
+  ],
+  "who": "Разработчикам и инженерам, запускающим локальные LLM-серверы.",
+  "hashtags": [
+   "LLM",
+   "Python",
+   "Benchmarking"
+  ],
+  "category": "Локальные нейросети",
+  "card_text": "Agent skill для ускорения локальных LLM-серверов на любом железе и квантовании с проверкой стабильности.",
+  "install": "git clone https://github.com/sybil-solutions/inference-optimisation-skill",
+  "red_flags": "",
+  "caption": "<b>Оптимизация скорости локальных LLM</b>\n\nСкилл для агентов (Claude Code и др.), помогающий методами холм-клаймбинга разгонять скорость локальных LLM под любые задачи.\n\n<b>Что умеет:</b>\n• Расчет теоретического предела скорости железа\n• Бенчмаркинг детекции регрессий и памяти\n• Интервальные контроли и логирование сбоев\n\n👤 <b>Кому пригодится:</b> Разработчикам и инженерам, запускающим локальные LLM-серверы.\n\n⭐ 3.9K · Python · MIT\n🔗 <a href=\"https://github.com/sybil-solutions/inference-optimisation-skill\">Открыть на GitHub</a>\n\n#LLM #Python #Benchmarking",
+  "admin_msg_id": 137,
+  "photo_file_id": "AgACAgIAAxkDAAOJazAlLcXWyKZr0D1AzdsnYLyDIYoAAuk5axu-vIBJgo39CSZe6-0BAAMCAAN3AAM9BA"
  }
 ]
