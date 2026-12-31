@@ -3098,5 +3098,129 @@
   "caption": "<b>Bungee: десктопный AI-агент с функцией отмотки</b>\n\nBungee читает активное окно, кликает и печатает в ваших программах по текстовой или голосовой команде. Главная фишка — функция возврата шагов назад.\n\n<b>Что умеет:</b>\n• Работа локально через Ollama или с облачными моделями\n• Функция Snap back для отката выполненных действий\n• Интеграция с Claude Code, Codex и Antigravity через MCP\n\n👤 <b>Кому пригодится:</b> Разработчикам и пользователям macOS/Linux, ищущим десктопную автоматизацию.\n\n⭐ 692 · TypeScript · Apache-2.0\n🔗 <a href=\"https://github.com/sherwinvishesh/bungee\">Открыть на GitHub</a>\n\n#aiagent #automation #opensource",
   "admin_msg_id": 142,
   "photo_file_id": "AgACAgIAAxkDAAOOazLqI4qSWrhbE0fQPlxj4D4qzukAAmofaxsFSphJqDJPNvSTbEEBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-01",
+  "id": "05e2d657",
+  "full_name": "andrew-babo/gflow4ai",
+  "url": "https://github.com/andrew-babo/gflow4ai",
+  "created_at": "2026-12-31T22:13:25.614154+00:00",
+  "status": "pending",
+  "stars_short": "2.2K",
+  "language": "TypeScript",
+  "license": "MIT",
+  "title": "GFlow4AI: Управление генерацией медиа через агентов",
+  "intro": "GFlow4AI связывает ваших ИИ-агентов (Claude, ChatGPT, Cursor) с вашими аккаунтами Google Flow для автоматической генерации картинок и видео.",
+  "features": [
+   "Подключение через MCP или REST API",
+   "Очередь задач с защитой от лимитов",
+   "Поддержка профилей с прокси и Chrome"
+  ],
+  "who": "Разработчики и пользователи ИИ-агентов, создающие контент",
+  "hashtags": [
+   "aiagents",
+   "chatgpt",
+   "opensource"
+  ],
+  "category": "Генерация видео",
+  "card_text": "Бесплатное Windows-приложение, позволяющее Claude, ChatGPT и другим агентам создавать изображения и видео через ваши аккаунты Google Flow.",
+  "install": "git clone https://github.com/andrew-babo/gflow4ai.git",
+  "red_flags": "Приложение находится в public beta, распространяется как неподписанный exe-файл для Windows с риском блокировки аккаунтов Google за автоматизацию. накрутка звёзд?",
+  "caption": "<b>GFlow4AI: Управление генерацией медиа через агентов</b>\n\nGFlow4AI связывает ваших ИИ-агентов (Claude, ChatGPT, Cursor) с вашими аккаунтами Google Flow для автоматической генерации картинок и видео.\n\n<b>Что умеет:</b>\n• Подключение через MCP или REST API\n• Очередь задач с защитой от лимитов\n• Поддержка профилей с прокси и Chrome\n\n👤 <b>Кому пригодится:</b> Разработчики и пользователи ИИ-агентов, создающие контент\n\n⭐ 2.2K · TypeScript · MIT\n🔗 <a href=\"https://github.com/andrew-babo/gflow4ai\">Открыть на GitHub</a>\n\n#aiagents #chatgpt #opensource",
+  "admin_msg_id": 144,
+  "photo_file_id": "AgACAgIAAxkDAAOQazbTiZLSQezP1VgasVBRO8PHrkIAAuIpaxtD8LFJMRcuhtXfTCYBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-01",
+  "id": "61cc0b44",
+  "full_name": "Joker-x-dev/DeftHand",
+  "url": "https://github.com/Joker-x-dev/DeftHand",
+  "created_at": "2026-12-31T22:13:43.199167+00:00",
+  "status": "pending",
+  "stars_short": "1.2K",
+  "language": "Kotlin",
+  "license": "GPL-3.0",
+  "title": "Универсальный AI-агент для Android",
+  "intro": "DeftHand — это универсальный AI-агент для Android, который понимает ваши цели, выполняет действия на экране и превращает повторяющуюся работу в правила и макросы.",
+  "features": [
+   "Автоматическое выполнение задач по описанию цели",
+   "Создание правил и макросов для фоновой работы",
+   "Поддержка локальных моделей и облачных API"
+  ],
+  "who": "владельцам Android-устройств, желающим автоматизировать рутину",
+  "hashtags": [
+   "android",
+   "aiagent",
+   "automation"
+  ],
+  "category": "AI-агенты",
+  "card_text": "DeftHand управляет телефоном по текстовому описанию, автоматизирует рутину через правила, макросы и локальные LLM.",
+  "install": "git clone https://github.com/Joker-x-dev/DeftHand.git",
+  "red_flags": "",
+  "caption": "<b>Универсальный AI-агент для Android</b>\n\nDeftHand — это универсальный AI-агент для Android, который понимает ваши цели, выполняет действия на экране и превращает повторяющуюся работу в правила и макросы.\n\n<b>Что умеет:</b>\n• Автоматическое выполнение задач по описанию цели\n• Создание правил и макросов для фоновой работы\n• Поддержка локальных моделей и облачных API\n\n👤 <b>Кому пригодится:</b> владельцам Android-устройств, желающим автоматизировать рутину\n\n⭐ 1.2K · Kotlin · GPL-3.0\n🔗 <a href=\"https://github.com/Joker-x-dev/DeftHand\">Открыть на GitHub</a>\n\n#android #aiagent #automation",
+  "admin_msg_id": 145,
+  "photo_file_id": "AgACAgIAAxkDAAORazbTmgS8tnFxOUklP-uY2KHZ7BUAAuUpaxtD8LFJAAEveTgFUEHOAQADAgADdwADPQQ"
+ },
+ {
+  "publish_from": "2027-01-01",
+  "id": "27143584",
+  "full_name": "DeadInternetStudios/wet-pixels",
+  "url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "created_at": "2026-12-31T22:14:14.454961+00:00",
+  "status": "pending",
+  "stars_short": "3.8K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "Wet Pixels: AI-агент и тулзовина для пиксель-арта",
+  "intro": "Wet Pixels решает проблемы непостоянной палитры, плоского освещения и дерганой анимации. Набор инструментов для генерации спрайтов, работы с освещением и интеграции в Godot.",
+  "features": [
+   "Управление через агентов Claude Code или Codex",
+   "Экспорт спрайт-листов и данных кадров",
+   "Поддержка динамического освещения в Godot"
+  ],
+  "who": "Разработчикам игр и пиксель-арт художникам",
+  "hashtags": [
+   "gamedev",
+   "pixelart",
+   "godot"
+  ],
+  "category": "Геймдев",
+  "card_text": "Инструмент для создания пиксель-арта с динамическим освещением и погодой в Godot. Работает через AI-агентов и Python.",
+  "install": "python -m pip install .",
+  "red_flags": "накрутка звёзд?",
+  "caption": "<b>Wet Pixels: AI-агент и тулзовина для пиксель-арта</b>\n\nWet Pixels решает проблемы непостоянной палитры, плоского освещения и дерганой анимации. Набор инструментов для генерации спрайтов, работы с освещением и интеграции в Godot.\n\n<b>Что умеет:</b>\n• Управление через агентов Claude Code или Codex\n• Экспорт спрайт-листов и данных кадров\n• Поддержка динамического освещения в Godot\n\n👤 <b>Кому пригодится:</b> Разработчикам игр и пиксель-арт художникам\n\n⭐ 3.8K · Python · MIT\n🔗 <a href=\"https://github.com/DeadInternetStudios/wet-pixels\">Открыть на GitHub</a>\n\n#gamedev #pixelart #godot",
+  "admin_msg_id": 146,
+  "photo_file_id": "AgACAgIAAxkDAAOSazbTunYIFTZDItktd7iPLMNq4hUAAuspaxtD8LFJoDa2FIeilN8BAAMCAAN5AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-01",
+  "id": "fc199160",
+  "full_name": "lukaizj/prompt-gallery",
+  "url": "https://github.com/lukaizj/prompt-gallery",
+  "created_at": "2026-12-31T22:14:39.110052+00:00",
+  "status": "pending",
+  "stars_short": "679",
+  "language": "JavaScript",
+  "license": "MIT",
+  "title": "Prompt Gallery: 27 000+ AI-промптов с превью",
+  "intro": "Большой архив AI-промптов и изображений с поиском, фильтрацией по моделям и готовыми данными для генерации через Midjourney, Flux и другие инструменты.",
+  "features": [
+   "27 036 промптов в 14 категориях и 100 подкатегориях",
+   "Поиск с поддержкой синонимов и локальные коллекции",
+   "Открытые JSON-данные и каталог в репозитории"
+  ],
+  "who": "AI-художникам и разработчикам генеративного контента",
+  "hashtags": [
+   "aiart",
+   "prompts",
+   "opensource"
+  ],
+  "category": "Генерация картинок",
+  "card_text": "Статичная онлайн-галерея с 27 036 промптами для генерации изображений по 14 категориям, с реальными превью и открытыми данными.",
+  "install": "git clone https://github.com/lukaizj/prompt-gallery.git",
+  "red_flags": "",
+  "caption": "<b>Prompt Gallery: 27 000+ AI-промптов с превью</b>\n\nБольшой архив AI-промптов и изображений с поиском, фильтрацией по моделям и готовыми данными для генерации через Midjourney, Flux и другие инструменты.\n\n<b>Что умеет:</b>\n• 27 036 промптов в 14 категориях и 100 подкатегориях\n• Поиск с поддержкой синонимов и локальные коллекции\n• Открытые JSON-данные и каталог в репозитории\n\n👤 <b>Кому пригодится:</b> AI-художникам и разработчикам генеративного контента\n\n⭐ 679 · JavaScript · MIT\n🔗 <a href=\"https://github.com/lukaizj/prompt-gallery\">Открыть на GitHub</a>\n\n#aiart #prompts #opensource",
+  "admin_msg_id": 147,
+  "photo_file_id": "AgACAgIAAxkDAAOTazbT0b9qAeOMISrhnDPhJd0t3eUAAu0paxtD8LFJhKyZhsOx7TQBAAMCAAN3AAM9BA"
  }
 ]
