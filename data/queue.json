@@ -3222,5 +3222,129 @@
   "caption": "<b>Prompt Gallery: 27 000+ AI-промптов с превью</b>\n\nБольшой архив AI-промптов и изображений с поиском, фильтрацией по моделям и готовыми данными для генерации через Midjourney, Flux и другие инструменты.\n\n<b>Что умеет:</b>\n• 27 036 промптов в 14 категориях и 100 подкатегориях\n• Поиск с поддержкой синонимов и локальные коллекции\n• Открытые JSON-данные и каталог в репозитории\n\n👤 <b>Кому пригодится:</b> AI-художникам и разработчикам генеративного контента\n\n⭐ 679 · JavaScript · MIT\n🔗 <a href=\"https://github.com/lukaizj/prompt-gallery\">Открыть на GitHub</a>\n\n#aiart #prompts #opensource",
   "admin_msg_id": 147,
   "photo_file_id": "AgACAgIAAxkDAAOTazbT0b9qAeOMISrhnDPhJd0t3eUAAu0paxtD8LFJhKyZhsOx7TQBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-02",
+  "id": "d238730b",
+  "full_name": "KinGao294/voicedive",
+  "url": "https://github.com/KinGao294/voicedive",
+  "created_at": "2027-01-01T20:30:25.932224+00:00",
+  "status": "pending",
+  "stars_short": "440",
+  "language": "Swift",
+  "license": "",
+  "title": "VoiceDive: Голосовой контроль Mac",
+  "intro": "Открытый аналог OpenAI SkyDive для macOS (~2MB): управляйте Mac голосом через OpenRouter без дорогих подписок.",
+  "features": [
+   "Запуск по快捷键 Q + Space",
+   "Голосовые ответы и кастомная память",
+   "Интеграция с 26 AI-агентами и WeChat"
+  ],
+  "who": "Разработчики и пользователи Mac, желающие управлять системой голосом",
+  "hashtags": [
+   "VoiceDive",
+   "MacOS",
+   "AI"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Обеспечьте голосовое управление Mac через OpenRouter без подписок: работайте с AI-агентами, приложениями и чатами.",
+  "install": "帮我自动化安装 VoiceDive，照着项目里的 INSTALL.md 一步步做完：https://github.com/KinGao294/voicedive",
+  "red_flags": "Функция автоматизации WeChat может привести к бану аккаунта, используйте с осторожностью на второстепенных аккаунтах.",
+  "caption": "<b>VoiceDive: Голосовой контроль Mac</b>\n\nОткрытый аналог OpenAI SkyDive для macOS (~2MB): управляйте Mac голосом через OpenRouter без дорогих подписок.\n\n<b>Что умеет:</b>\n• Запуск по快捷键 Q + Space\n• Голосовые ответы и кастомная память\n• Интеграция с 26 AI-агентами и WeChat\n\n👤 <b>Кому пригодится:</b> Разработчики и пользователи Mac, желающие управлять системой голосом\n\n⭐ 440 · Swift\n🔗 <a href=\"https://github.com/KinGao294/voicedive\">Открыть на GitHub</a>\n\n#VoiceDive #MacOS #AI",
+  "admin_msg_id": 149,
+  "photo_file_id": "AgACAgIAAxkDAAOVazgM5fLE3r52z2Npan4curOKFgIAAgEnaxvvfcFJ-p8Dtb5DQt8BAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-02",
+  "id": "417d47b5",
+  "full_name": "wzc520pyfm/open-intelligent-ui",
+  "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+  "created_at": "2027-01-01T20:30:45.589618+00:00",
+  "status": "pending",
+  "stars_short": "2.4K",
+  "language": "TypeScript",
+  "license": "MIT",
+  "title": "Open Intelligent UI: генеративный интерфейс без каталога",
+  "intro": "Инструмент для генеративного UI, где модель собирает интерфейсы на базе UI SDK и DESIGN.md вместо жесткого каталога компонентов.",
+  "features": [
+   "Разделение поведения UI SDK и дизайна DESIGN.md",
+   "Рендеринг MDX-подобной разметки в живой интерфейс",
+   "Поддержка токенов цвета, шрифтов и анимации"
+  ],
+  "who": "Разработчикам ИИ-приложений и генеративных интерфейсов",
+  "hashtags": [
+   "GenUI",
+   "TypeScript",
+   "React"
+  ],
+  "category": "AI-инструменты",
+  "card_text": "Интеллектуальный генеративный UI на основе UI SDK и DESIGN.md. Модель собирает страницы из готовых поведений и дизайн-токенов.",
+  "install": "pnpm install",
+  "red_flags": "",
+  "caption": "<b>Open Intelligent UI: генеративный интерфейс без каталога</b>\n\nИнструмент для генеративного UI, где модель собирает интерфейсы на базе UI SDK и DESIGN.md вместо жесткого каталога компонентов.\n\n<b>Что умеет:</b>\n• Разделение поведения UI SDK и дизайна DESIGN.md\n• Рендеринг MDX-подобной разметки в живой интерфейс\n• Поддержка токенов цвета, шрифтов и анимации\n\n👤 <b>Кому пригодится:</b> Разработчикам ИИ-приложений и генеративных интерфейсов\n\n⭐ 2.4K · TypeScript · MIT\n🔗 <a href=\"https://github.com/wzc520pyfm/open-intelligent-ui\">Открыть на GitHub</a>\n\n#GenUI #TypeScript #React",
+  "admin_msg_id": 150,
+  "photo_file_id": "AgACAgIAAxkDAAOWazgM-CyfPbYfVUlxKU9hxivKLd4AAgInaxvvfcFJs6Hi3M5n7EIBAAMCAAN5AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-02",
+  "id": "76ba0d25",
+  "full_name": "DEEIX-AI/Winc",
+  "url": "https://github.com/DEEIX-AI/Winc",
+  "created_at": "2027-01-01T20:31:04.800349+00:00",
+  "status": "pending",
+  "stars_short": "10.4K",
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "title": "Winc — быстрый десктопный редактор на Rust",
+  "intro": "Winc — это десктопный редактор с холодным стартом за 95 мс, написанный на Rust и CPUI. Он мгновенно реагирует на ввод и эффективно работает с гигантскими файлами.",
+  "features": [
+   "Холодный старт за 95 мс и поддержка файлов в гигабайты",
+   "Встроенный LSP, Git, терминал и SSH-удаленная работа",
+   "Интерактивный Vim-режим и система плагинов"
+  ],
+  "who": "Разработчикам, ценящим скорость работы редактора",
+  "hashtags": [
+   "winc",
+   "rust",
+   "editor"
+  ],
+  "category": "Редакторы",
+  "card_text": "Легкий и быстрый десктопный редактор на Rust и собственном UI-тулките CPUI с поддержкой LSP, Git и терминала.",
+  "install": "git clone https://github.com/DEEIX-AI/Winc.git",
+  "red_flags": "",
+  "caption": "<b>Winc — быстрый десктопный редактор на Rust</b>\n\nWinc — это десктопный редактор с холодным стартом за 95 мс, написанный на Rust и CPUI. Он мгновенно реагирует на ввод и эффективно работает с гигантскими файлами.\n\n<b>Что умеет:</b>\n• Холодный старт за 95 мс и поддержка файлов в гигабайты\n• Встроенный LSP, Git, терминал и SSH-удаленная работа\n• Интерактивный Vim-режим и система плагинов\n\n👤 <b>Кому пригодится:</b> Разработчикам, ценящим скорость работы редактора\n\n⭐ 10.4K · Rust · GPL-3.0\n🔗 <a href=\"https://github.com/DEEIX-AI/Winc\">Открыть на GitHub</a>\n\n#winc #rust #editor",
+  "admin_msg_id": 151,
+  "photo_file_id": "AgACAgIAAxkDAAOXazgNDEno3sj11jCAKj_os_ZBQuIAAgMnaxvvfcFJsDxwNqem5qgBAAMCAAN3AAM9BA"
+ },
+ {
+  "publish_from": "2027-01-02",
+  "id": "2f59680e",
+  "full_name": "thom-heinrich/piratecontextprotocol",
+  "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "created_at": "2027-01-01T20:31:24.474371+00:00",
+  "status": "pending",
+  "stars_short": "2.2K",
+  "language": "Python",
+  "license": "MIT",
+  "title": "Freebotter и Pirate Context Protocol",
+  "intro": "Freebotter — десктопное приложение для macOS, Windows и Linux, позволяющее подключить бесплатный чат-бот к вашему ПК с помощью ссылки на базе протокола PCP.",
+  "features": [
+   "Временный доступ к личным заметкам и памяти",
+   "Шринирование экрана и просмотр папок",
+   "Обмен файлами и бесконечные загрузки"
+  ],
+  "who": "Тем, кто хочет дать бесплатным чат-ботам доступ к локальным файлам и ПК",
+  "hashtags": [
+   "AI",
+   "Python",
+   "Agents"
+  ],
+  "category": "AI-агенты",
+  "card_text": "Подключайте бесплатные чат-боты к компьютеру через ссылку для доступа к памяти, файлам и экрану.",
+  "install": "git clone https://github.com/thom-heinrich/piratecontextprotocol.git",
+  "red_flags": "Windows installer is not yet digitally signed. Microsoft Defender SmartScreen may show a warning when you run it.",
+  "caption": "<b>Freebotter и Pirate Context Protocol</b>\n\nFreebotter — десктопное приложение для macOS, Windows и Linux, позволяющее подключить бесплатный чат-бот к вашему ПК с помощью ссылки на базе протокола PCP.\n\n<b>Что умеет:</b>\n• Временный доступ к личным заметкам и памяти\n• Шринирование экрана и просмотр папок\n• Обмен файлами и бесконечные загрузки\n\n👤 <b>Кому пригодится:</b> Тем, кто хочет дать бесплатным чат-ботам доступ к локальным файлам и ПК\n\n⭐ 2.2K · Python · MIT\n🔗 <a href=\"https://github.com/thom-heinrich/piratecontextprotocol\">Открыть на GitHub</a>\n\n#AI #Python #Agents",
+  "admin_msg_id": 152,
+  "photo_file_id": "AgACAgIAAxkDAAOYazgNH2FbbPLTpIQAAU-w1haRruuuAAIEJ2sb733BSbLhPl8mzi5RAQADAgADdwADPQQ"
  }
 ]
